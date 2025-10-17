@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhavik Nagrare | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f9; /* ✅ clean, professional light background */
+      color: #1e293b;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: #ffffffcc;
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      color: #2563eb; /* blue accent */
+      letter-spacing: 0.5px;
+    }
+
+    nav a {
+      color: #1e293b;
+      margin-left: 1.5rem;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #2563eb;
+    }
+
+    section {
+      padding: 6rem 2rem;
+      max-width: 950px;
+      margin: auto;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding-top: 8rem;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      color: #111827;
+    }
+
+    .hero p {
+      margin-top: 1rem;
+      font-size: 1.2rem;
+      color: #475569;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 2rem;
+      padding: 0.8rem 2rem;
+      background-color: #2563eb;
+      color: #fff;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #1d4ed8;
+      transform: scale(1.05);
+    }
+
+    /* About Section */
+    .about p {
+      font-size: 1rem;
+      line-height: 1.8;
+      color: #334155;
+      margin-top: 1rem;
+    }
+
+    /* Skills Section */
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .skill {
+      background: #e2e8f0;
+      padding: 1rem 1.5rem;
+      border-radius: 10px;
+      color: #1e3a8a;
+      font-weight: 600;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+
+    /* Now Section */
+    .now ul {
+      list-style: none;
+      margin-top: 1.5rem;
+    }
+
+    .now li {
+      background: #e2e8f0;
+      margin: 0.5rem 0;
+      padding: 0.8rem 1rem;
+      border-radius: 8px;
+      color: #334155;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+
+    /* Contact */
+    .contact a {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #64748b;
+      border-top: 1px solid #e2e8f0;
+      background: #f8fafc;
+      margin-top: 3rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .skills-list {
+        flex-direction: column;
+      }
+      nav {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Bhavik Nagrare</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#now">Now</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Hi, I'm Bhavik 👋</h2>
+    <p>A BCCA Student & Aspiring Freelancer creating websites using AI tools.</p>
+    <a href="#contact" class="btn">Let’s Work Together</a>
+  </section>
+
+  <section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+      I’m a passionate learner and second-year BCCA student who loves exploring technology, AI tools, and creative design. 
+      I specialize in building simple, modern webpages for individuals and small businesses using no-code and AI-based tools.
+    </p>
+  </section>
+
+  <section class="skills" id="skills">
+    <h2>My Skills</h2>
+    <div class="skills-list">
+      <div class="skill">AI Website Design (Framer / Durable)</div>
+      <div class="skill">Canva Graphics</div>
+      <div class="skill">HTML & CSS Basics</div>
+      <div class="skill">Content Writing</div>
+    </div>
+  </section>
+
+  <section class="now" id="now">
+    <h2>What I’m Doing Now</h2>
+    <ul>
+      <li>🎓 Pursuing BCCA (2nd Year)</li>
+      <li>📘 Preparing for Government Exams</li>
+      <li>💻 Learning AI tools and freelancing basics</li>
+      <li>🚀 Building my personal and client websites</li>
+    </ul>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <p>📧 Email: <a href="mailto:bhaviknagrare@email.com">bhaviknagrare@email.com</a></p>
+    <p>📷 Instagram: <a href="https://instagram.com/" target="_blank">@bhaviknagrare</a></p>
+    <p>💼 LinkedIn: <a href="https://linkedin.com/" target="_blank">Bhavik Nagrare</a></p>
+  </section>
+
+  <footer>
+    © 2025 Bhavik Nagrare | Built with 💙 using HTML, CSS, and JavaScript
+  </footer>
+
+  <script>
+    // Smooth scroll for buttons
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
